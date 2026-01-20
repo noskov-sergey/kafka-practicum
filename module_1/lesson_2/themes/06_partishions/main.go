@@ -32,6 +32,8 @@ func main() {
 		log.Fatalf("Invalid replication factor: %s: %v\n", os.Args[4], err)
 	}
 
+	//для коммита
+
 	// Cоздаём новый админский клиент.
 	a, err := kafka.NewAdminClient(&kafka.ConfigMap{"bootstrap.servers": bootstrapServers})
 	if err != nil {
